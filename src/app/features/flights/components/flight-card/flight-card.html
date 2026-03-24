@@ -1,0 +1,23 @@
+<a class="flight-card-link" [routerLink]="['/flights', flight.id]">
+  <article class="flight-card">
+    <div class="flight-top">
+      <span class="route">{{ flight.from }} → {{ flight.to }}</span>
+      <span class="price">${{ flight.price }}</span>
+    </div>
+
+    <p class="airline">{{ flight.airline }}</p>
+
+    <p class="flight-type">
+      @if (flight.stops === 0) {
+        Direct flight
+      } @else {
+        Connecting flight
+      }
+    </p>
+
+    <div class="flight-meta">
+      <span>Duration: {{ flight.duration }}</span>
+      <span>Stops: {{ flight.stops }}</span>
+    </div>
+  </article>
+</a>

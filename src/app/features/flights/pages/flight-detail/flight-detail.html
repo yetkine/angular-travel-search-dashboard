@@ -1,0 +1,76 @@
+<section class="flight-detail-page">
+  <div class="container">
+    <a routerLink="/" class="back-link">← Back to results</a>
+
+    @if (flight) {
+      <div class="detail-card">
+        <div class="detail-header">
+          <div>
+            <p class="eyebrow">Flight Detail</p>
+            <h1>{{ flight.from }} → {{ flight.to }}</h1>
+            <p class="airline">{{ flight.airline }}</p>
+          </div>
+
+          <div class="price-box">
+            <span class="price-label">Price</span>
+            <strong class="price">${{ flight.price }}</strong>
+          </div>
+        </div>
+
+        <div class="actions-row">
+          <button class="favorite-button" (click)="toggleFavorite()">
+            @if (isFavorite) {
+              Remove from Favorites
+            } @else {
+              Add to Favorites
+            }
+          </button>
+        </div>
+
+        <div class="detail-grid">
+          <div class="detail-item">
+            <span class="detail-label">From</span>
+            <strong>{{ flight.from }}</strong>
+          </div>
+
+          <div class="detail-item">
+            <span class="detail-label">To</span>
+            <strong>{{ flight.to }}</strong>
+          </div>
+
+          <div class="detail-item">
+            <span class="detail-label">Duration</span>
+            <strong>{{ flight.duration }}</strong>
+          </div>
+
+          <div class="detail-item">
+            <span class="detail-label">Stops</span>
+            <strong>{{ flight.stops }}</strong>
+          </div>
+
+          <div class="detail-item">
+            <span class="detail-label">Flight Type</span>
+            <strong>
+              @if (flight.stops === 0) {
+                Direct flight
+              } @else {
+                Connecting flight
+              }
+            </strong>
+          </div>
+
+          <div class="detail-item">
+            <span class="detail-label">Flight ID</span>
+            <strong>#{{ flight.id }}</strong>
+          </div>
+        </div>
+      </div>
+    } @else {
+      <div class="not-found-card">
+        <h2>Flight not found</h2>
+        <p>The flight you are looking for does not exist.</p>
+        <a routerLink="/" class="back-button">Go back home</a>
+      </div>
+    }
+  </div>
+</section>

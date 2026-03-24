@@ -1,0 +1,93 @@
+[
+  {
+    "id": 1,
+    "from": "Istanbul",
+    "to": "Paris",
+    "airline": "Turkish Airlines",
+    "price": 320,
+    "duration": "3h 45m",
+    "stops": 0
+  },
+  {
+    "id": 2,
+    "from": "Istanbul",
+    "to": "Rome",
+    "airline": "Pegasus",
+    "price": 210,
+    "duration": "2h 50m",
+    "stops": 0
+  },
+  {
+    "id": 3,
+    "from": "Ankara",
+    "to": "Berlin",
+    "airline": "SunExpress",
+    "price": 260,
+    "duration": "3h 20m",
+    "stops": 1
+  },
+  {
+    "id": 4,
+    "from": "Izmir",
+    "to": "London",
+    "airline": "British Airways",
+    "price": 410,
+    "duration": "4h 10m",
+    "stops": 0
+  },
+  {
+    "id": 5,
+    "from": "Istanbul",
+    "to": "Barcelona",
+    "airline": "Vueling",
+    "price": 295,
+    "duration": "3h 35m",
+    "stops": 1
+  },
+  {
+    "id": 6,
+    "from": "Istanbul",
+    "to": "Amsterdam",
+    "airline": "Lufthansa",
+    "price": 310,
+    "duration": "3h 45m",
+    "stops": 0
+  },
+  {
+    "id": 8,
+    "from": "Antalya",
+    "to": "Dubai",
+    "airline": "Emirates",
+    "price": 480,
+    "duration": "4h 30m",
+    "stops": 0
+  },
+  {
+    "id": 9,
+    "from": "Antalya",
+    "to": "Dubai",
+    "airline": "Lufthansa",
+    "price": 380,
+    "duration": "4h 30m",
+    "stops": 2
+  },
+  {
+    "id": 10,
+    "from": "Antalya",
+    "to": "Dubai",
+    "airline": "Vueling",
+    "price": 280,
+    "duration": "4h 30m",
+    "stops": 1
+  },
+  {
+    "id": 11,
+    "from": "Antalya",
+    "to": "Dubai",
+    "airline": "Turkish Airlines",
+    "price": 580,
+    "duration": "4h 30m",
+    "stops": 0
+  }
+
+]

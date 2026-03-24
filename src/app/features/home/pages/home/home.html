@@ -1,0 +1,111 @@
+<section class="home">
+  <div class="container">
+    <p class="eyebrow">Angular + TypeScript + Sass + RxJS</p>
+
+    <h1>{{ pageTitle }}</h1>
+
+    <p class="subtitle">
+      Bu ekranı adım adım gerçek bir travel search dashboard’a dönüştüreceğiz.
+    </p>
+
+    <div class="search-card">
+      <div class="filters-grid">
+        <div class="filter-field">
+          <label for="destination" class="label">Destination or Airline</label>
+          <input
+            id="destination"
+            type="text"
+            class="search-input"
+            placeholder="Örn: Paris, Lufthansa, London"
+            [(ngModel)]="searchQuery"
+            (ngModelChange)="onSearchQueryChange($event)"
+          />
+        </div>
+
+        <div class="filter-field">
+          <label for="airline" class="label">Airline</label>
+          <select
+            id="airline"
+            class="select-input"
+            [(ngModel)]="selectedAirline"
+            (ngModelChange)="onFilterChange()"
+          >
+            <option value="">All airlines</option>
+
+            @for (airline of airlines; track airline) {
+              <option [value]="airline">{{ airline }}</option>
+            }
+          </select>
+        </div>
+
+        <div class="filter-field">
+          <label for="sortBy" class="label">Sort by</label>
+          <select
+            id="sortBy"
+            class="select-input"
+            [(ngModel)]="sortBy"
+            (ngModelChange)="onFilterChange()"
+          >
+            <option value="recommended">Recommended</option>
+            <option value="price-asc">Price: Low to High</option>
+            <option value="price-desc">Price: High to Low</option>
+          </select>
+        </div>
+      </div>
+
+      <label class="checkbox-row">
+        <input
+          type="checkbox"
+          [(ngModel)]="directOnly"
+          (ngModelChange)="onFilterChange()"
+        />
+        <span>Direct flights only</span>
+      </label>
+
+      <div class="actions-row">
+        <button class="secondary-button" (click)="clearFilters()">
+          Clear Filters
+        </button>
+      </div>
+
+      <p class="live-preview">
+        Current query:
+        <strong>{{ searchQuery || 'Yok' }}</strong>
+      </p>
+
+      <p class="helper-text">
+        Yazı alanı canlı arama kullanır. Select ve checkbox filtreleri anında uygulanır.
+      </p>
+
+      <p class="status">{{ searchStatus }}</p>
+      <p class="status secondary-status">
+        Active search query: {{ activeSearchQuery || 'Yok' }}
+      </p>
+      <p class="status secondary-status">
+        Last searched destination: {{ lastSearchedDestination }}
+      </p>
+    </div>
+
+    @if (hasSearched) {
+      <section class="results-section">
+        <div class="results-header">
+          <h2>Flight Results</h2>
+          <p>{{ filteredFlights.length }} result found</p>
+        </div>
+
+        @if (filteredFlights.length > 0) {
+          <div class="results-grid">
+            @for (flight of filteredFlights; track flight.id) {
+              <app-flight-card [flight]="flight"></app-flight-card>
+            }
+          </div>
+        } @else {
+          <div class="empty-state">
+            <h3>No flights found</h3>
+            <p>Try changing the airline, sort option or direct flight filter.</p>
+          </div>
+        }
+      </section>
+    }
+  </div>
+</section>
