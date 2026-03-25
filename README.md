@@ -1,59 +1,96 @@
-# TravelSearchDashboard
+# Angular Travel Search Dashboard
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 21.2.3.
+An Angular travel search dashboard developed to practice component-based architecture, routing, RxJS, services, localStorage, and HttpClient with mock data.
 
-## Development server
+## Project Purpose
 
-To start a local development server, run:
+This project was built to learn Angular through a real application.  
+The goal was not only to create a user interface, but also to understand important Angular concepts such as:
 
-```bash
+- standalone components
+- routing
+- services
+- RxJS
+- TypeScript models
+- localStorage
+- HttpClient
+- dynamic rendering
+
+## Features
+
+- Search flights by destination or airline
+- Filter flights by airline
+- Show only direct flights
+- Sort flights by price
+- View flight details
+- Add and remove favorite flights
+- Store favorites in localStorage
+- Load mock data from a JSON file with HttpClient
+
+## Technologies Used
+
+- Angular
+- TypeScript
+- Sass (SCSS)
+- RxJS
+- Angular Router
+- HttpClient
+- localStorage
+
+## Key Concepts Practiced
+
+- Component-based architecture
+- Parent-child communication with @Input
+- Angular template syntax with @if and @for
+- Two-way binding with ngModel
+- Reactive live search with RxJS
+- Service-based logic separation
+- Dynamic routing with route parameters
+- Persistent user data with localStorage
+- Async data loading with HttpClient
+
+## Screens
+
+- Home page
+- Filtered results
+- Flight detail page
+- Favorites page
+
+## How to Run the Project
+
+- Clone the repository:
+git clone https://github.com/YOUR_USERNAME/angular-travel-search-dashboard.git
+
+- Go to the project folder:
+cd angular-travel-search-dashboard
+
+- Install dependencies:
+npm install
+
+- Start the development server:
 ng serve
-```
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+- Open in browser:
+http://localhost:4200
 
-## Code scaffolding
+## What I Learned
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+Through this project, I improved my understanding of:
 
-```bash
-ng generate component component-name
-```
+- Angular fundamentals
+- TypeScript data modeling
+- RxJS live search logic
+- Routing and dynamic pages
+- Service architecture
+- HttpClient usage
+- localStorage-based persistence
+- frontend debugging and problem solving
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
 
-```bash
-ng generate --help
-```
+## Future Improvements
 
-## Building
-
-To build the project run:
-
-```bash
-ng build
-```
-
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
-
-## Running unit tests
-
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
-
-```bash
-ng test
-```
-
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+- Loading and error states
+- Reactive forms
+- Real backend integration
+- Unit testing
+- Deployment
